@@ -11,7 +11,11 @@ jobs:
       matrix:
         python-version: ["3.10", "3.12"]
     steps:
-      - uses: actions/checkout@v4
+      # This repo uses SHA-256 git objects, which actions/checkout can't fetch yet,
+      # so clone it with plain git instead.
+      - name: Check out code
+        run: |
+          git clone --depth 1 --branch "${GITHUB_REF_NAME}" "https://github.com/${GITHUB_REPOSITORY}.git" .
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
