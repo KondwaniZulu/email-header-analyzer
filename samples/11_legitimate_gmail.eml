@@ -1,0 +1,20 @@
+Delivered-To: student@university.ac.uk
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com [209.85.220.41])
+        by mx.university.ac.uk with ESMTPS id 9f2a1
+        for <student@university.ac.uk>; Tue, 8 Dec 2026 10:02:13 +0000
+Received: by mail-sor-f41.google.com with SMTP id a1sor123;
+        Tue, 08 Dec 2026 02:02:12 -0800 (PST)
+Authentication-Results: mx.university.ac.uk;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=abc123;
+       spf=pass (google.com: domain of jane.doe@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=jane.doe@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=gmail.com; s=20230601;
+        h=to:subject:message-id:date:from:mime-version; bh=abc=; b=xyz=
+Return-Path: <jane.doe@gmail.com>
+From: Jane Doe <jane.doe@gmail.com>
+To: student@university.ac.uk
+Subject: Notes from today's forensics lab
+Date: Tue, 8 Dec 2026 10:02:01 +0000
+Message-ID: <CAB1x2y3z@mail.gmail.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
