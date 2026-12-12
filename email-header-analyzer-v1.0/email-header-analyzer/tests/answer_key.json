@@ -1,0 +1,93 @@
+{
+  "01_newsletter_all_pass": {
+    "file": "clean/01_newsletter_all_pass.eml",
+    "verdict": "clean",
+    "flags": []
+  },
+  "02_internal_colleague": {
+    "file": "clean/02_internal_colleague.eml",
+    "verdict": "clean",
+    "flags": []
+  },
+  "03_helpdesk_reply_to_same_org": {
+    "file": "clean/03_helpdesk_reply_to_same_org.eml",
+    "verdict": "clean",
+    "flags": []
+  },
+  "04_spoofed_ceo_spf_fail": {
+    "file": "suspicious/04_spoofed_ceo_spf_fail.eml",
+    "verdict": "high",
+    "flags": [
+      "spf_fail",
+      "dkim_none",
+      "dmarc_fail",
+      "no_rdns",
+      "message_id_domain_mismatch",
+      "suspicious_x_mailer",
+      "urgency_priority"
+    ]
+  },
+  "05_dkim_body_hash_fail": {
+    "file": "suspicious/05_dkim_body_hash_fail.eml",
+    "verdict": "high",
+    "flags": [
+      "dkim_fail",
+      "spf_softfail",
+      "dmarc_fail",
+      "unexpected_relay"
+    ]
+  },
+  "06_reply_to_mismatch": {
+    "file": "suspicious/06_reply_to_mismatch.eml",
+    "verdict": "medium",
+    "flags": [
+      "reply_to_domain_mismatch"
+    ]
+  },
+  "07_lookalike_domain_auth_pass": {
+    "file": "suspicious/07_lookalike_domain_auth_pass.eml",
+    "verdict": "high",
+    "flags": [
+      "lookalike_domain",
+      "display_name_contains_address",
+      "dmarc_policy_none"
+    ]
+  },
+  "08_forged_received_hop": {
+    "file": "suspicious/08_forged_received_hop.eml",
+    "verdict": "high",
+    "flags": [
+      "received_chain_broken",
+      "helo_rdns_mismatch",
+      "spf_fail",
+      "dkim_none",
+      "dmarc_fail"
+    ]
+  },
+  "09_time_inconsistency": {
+    "file": "suspicious/09_time_inconsistency.eml",
+    "verdict": "medium",
+    "flags": [
+      "date_in_future",
+      "received_time_out_of_order",
+      "dmarc_policy_none"
+    ]
+  },
+  "10_bulk_mailer_no_auth": {
+    "file": "suspicious/10_bulk_mailer_no_auth.eml",
+    "verdict": "high",
+    "flags": [
+      "external_claims_own_domain",
+      "spf_none",
+      "dkim_none",
+      "dmarc_fail",
+      "envelope_from_mismatch",
+      "helo_not_fqdn",
+      "no_rdns",
+      "no_tls",
+      "suspicious_x_mailer",
+      "undisclosed_recipients",
+      "encoded_subject"
+    ]
+  }
+}

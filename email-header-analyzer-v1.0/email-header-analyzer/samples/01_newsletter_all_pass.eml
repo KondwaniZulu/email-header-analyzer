@@ -1,0 +1,31 @@
+Return-Path: <bounces+48213@news.example.com>
+Delivered-To: alice@example.org
+Received: from mx1.example.org (mx1.example.org [192.0.2.25])
+        by mail.example.org with LMTP id 7Hq2kA
+        for <alice@example.org>; Tue, 08 Dec 2026 09:14:07 +0000
+Received: from out-12.news.example.com (out-12.news.example.com [198.51.100.12])
+        by mx1.example.org (Postfix) with ESMTPS id 4F2A13C0042
+        for <alice@example.org>; Tue, 08 Dec 2026 09:14:05 +0000 (UTC)
+Received: from app-03.internal.news.example.com (app-03.internal.news.example.com [198.51.100.40])
+        by out-12.news.example.com (Postfix) with ESMTP id 9B1C0A1
+        for <alice@example.org>; Tue, 08 Dec 2026 09:14:02 +0000 (UTC)
+Authentication-Results: mx1.example.org;
+        spf=pass (mx1.example.org: domain of bounces+48213@news.example.com designates 198.51.100.12 as permitted sender) smtp.mailfrom=bounces+48213@news.example.com;
+        dkim=pass header.d=example.com header.s=news2026 header.b=Qm9vb2s1;
+        dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=example.com
+Received-SPF: pass (mx1.example.org: domain of bounces+48213@news.example.com designates 198.51.100.12 as permitted sender) client-ip=198.51.100.12; envelope-from=<bounces+48213@news.example.com>; helo=out-12.news.example.com;
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.com; s=news2026;
+        t=1796721242; h=from:to:subject:date:message-id:list-unsubscribe;
+        bh=47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=;
+        b=Qm9vb2s1dGhpc2lzYWZha2VzaWduYXR1cmVmb3J0ZXN0aW5nb25seQ==
+From: Example Weekly <newsletter@example.com>
+To: alice@example.org
+Subject: Your Example Weekly digest - 8 December
+Date: Tue, 08 Dec 2026 09:14:01 +0000
+Message-ID: <20261208091401.48213.a1b2c3@news.example.com>
+List-Unsubscribe: <https://news.example.com/unsub/48213>, <mailto:unsub-48213@news.example.com>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Here is your weekly digest. (Sample message for header analysis testing.)

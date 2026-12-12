@@ -1,0 +1,28 @@
+Return-Path: <hr@example.com>
+Delivered-To: alice@example.org
+Received: from mx1.example.org (mx1.example.org [192.0.2.25])
+        by mail.example.org with LMTP id Rr17tY
+        for <alice@example.org>; Mon, 07 Dec 2026 13:10:41 +0000
+Received: from mail.example.com (dsl-203-0-113-54.isp.example [203.0.113.54])
+        by mx1.example.org (Postfix) with ESMTP id 9D2E43C0064
+        for <alice@example.org>; Mon, 07 Dec 2026 13:10:39 +0000 (UTC)
+Received: from smtp-internal.example.com (smtp-internal.example.com [10.14.2.9])
+        by mail-gw.example.com (Exim 4.96) with ESMTP id 1rTqzA
+        for <alice@example.org>; Mon, 07 Dec 2026 13:10:30 +0000
+Received: from hr-desktop.example.com ([10.14.7.33])
+        by smtp-internal.example.com (Exim 4.96) with ESMTP id 1rTqz9
+        for <alice@example.org>; Mon, 07 Dec 2026 13:10:28 +0000
+Authentication-Results: mx1.example.org;
+        spf=fail (mx1.example.org: domain of hr@example.com does not designate 203.0.113.54 as permitted sender) smtp.mailfrom=hr@example.com;
+        dkim=none;
+        dmarc=fail (p=REJECT) header.from=example.com
+Received-SPF: fail client-ip=203.0.113.54; envelope-from=<hr@example.com>; helo=mail.example.com;
+From: Example HR <hr@example.com>
+To: alice@example.org
+Subject: 2027 salary adjustment letter
+Date: Mon, 07 Dec 2026 13:10:27 +0000
+Message-ID: <CAF5x0q=9d2e4@mail.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Please review the attached salary adjustment letter. (Sample message for header analysis testing.)
