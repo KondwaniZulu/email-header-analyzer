@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if report %}{{ report.level }} risk ({{ report.score }}) · {% endif %}Email Header Analyzer</title>
+<title>{% if report %}{{ report.level }} risk ({{ report.score }}) · {% endif %}MailTrace</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%232f5bd3' d='M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z'/></svg>">
 <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
@@ -12,7 +12,7 @@
   <div class="wrap brand">
     <svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/><path class="env" d="M8 9.5h8v5.5H8zM8 9.7l4 2.8 4-2.8"/></svg>
     <div>
-      <h1>Email Header Analyzer</h1>
+      <h1>MailTrace</h1>
       <p>Protocol-based forensic triage: SPF · DKIM · DMARC · Received chain · sender identity</p>
     </div>
   </div>

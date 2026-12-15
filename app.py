@@ -1,5 +1,5 @@
 """
-Flask web front end for the email header analyzer.
+Flask web front end for MailTrace, the email header analyzer.
 Run:  python app.py   then open http://127.0.0.1:5000
 """
 import json

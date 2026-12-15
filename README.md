@@ -1,4 +1,4 @@
-# Email Header Analyzer
+# MailTrace
 
 [![tests](https://github.com/KondwaniZulu/email-header-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/KondwaniZulu/email-header-analyzer/actions/workflows/tests.yml)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
@@ -6,7 +6,7 @@
 
 **Paste the raw headers of an email and find out whether it's lying about where it came from.**
 
-Email Header Analyzer is a small, offline Flask web app that reads raw email headers (pasted, or from
+MailTrace is an email header analyzer: a small, offline Flask web app that reads raw email headers (pasted, or from
 an `.eml` file) and flags signs of spoofing and phishing using the email authentication protocols
 (SPF, DKIM, DMARC) and the `Received` delivery chain. Every flag comes with a plain-English reason and
 the exact header text that triggered it, and the flags add up to a 0-100 risk score.
@@ -14,7 +14,7 @@ the exact header text that triggered it, and the flags add up to a 0-100 risk sc
 I built it as my project for a computer hacking & forensic investigation course, and I'm sharing it so
 other students and analysts can learn from it, use it, and improve it.
 
-![Screenshot of the analyzer flagging a forged Received hop with a 96/100 risk score](docs/screenshot.png)
+![Screenshot of MailTrace flagging a forged Received hop with a 96/100 risk score](docs/screenshot.png)
 
 ## Features
 
